@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Background circle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,54m-24,0a24,24 0,1 1,48 0a24,24 0,1 1,-48 0"/>
+    
+    <!-- "2" text -->
+    <path
+        android:fillColor="#6B7FD7"
+        android:pathData="M45,45 L45,42 Q45,38 49,38 L55,38 Q59,38 59,42 L59,48 Q59,52 55,52 L49,52 L49,56 L59,56 L59,62 L45,62 L45,52 Q45,48 49,48 L55,48 L55,45 L45,45"/>
+    
+    <!-- Sun rays (representing day) -->
+    <path
+        android:fillColor="#F5B971"
+        android:strokeWidth="0"
+        android:pathData="M67,38 L72,35 L70,40 L67,38
+                         M67,54 L73,54 L69,57 L67,54
+                         M67,70 L72,73 L68,68 L67,70"/>
+</vector>

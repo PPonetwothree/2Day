@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors -->
+    <color name="primary_light">#6B7FD7</color>
+    <color name="primary_dark">#8B9FE8</color>
+    <color name="on_primary_light">#FFFFFF</color>
+    <color name="on_primary_dark">#1A1A2E</color>
+    
+    <!-- Background Colors -->
+    <color name="background_light">#FAFBFF</color>
+    <color name="background_dark">#1A1A2E</color>
+    <color name="surface_light">#FFFFFF</color>
+    <color name="surface_dark">#252542</color>
+    
+    <!-- Text Colors -->
+    <color name="on_background_light">#1A1A2E</color>
+    <color name="on_background_dark">#E8E8F0</color>
+    <color name="on_surface_light">#2D2D44</color>
+    <color name="on_surface_dark">#E0E0EC</color>
+    
+    <!-- Accent Colors -->
+    <color name="secondary_light">#7DD3C0</color>
+    <color name="secondary_dark">#5FBFAB</color>
+    <color name="tertiary_light">#F5B971</color>
+    <color name="tertiary_dark">#E8A85C</color>
+    
+    <!-- Mood Colors -->
+    <color name="mood_great">#7DD3C0</color>
+    <color name="mood_good">#9BE8D8</color>
+    <color name="mood_okay">#F5D871</color>
+    <color name="mood_low">#F5A871</color>
+    <color name="mood_rough">#E88B8B</color>
+    
+    <!-- Semantic Colors -->
+    <color name="success">#7DD3C0</color>
+    <color name="warning">#F5C871</color>
+    <color name="error_soft">#E8A88B</color>
+</resources>

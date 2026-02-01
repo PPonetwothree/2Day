@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">2day</string>
+    <string name="home_tab">Home</string>
+    <string name="tasks_tab">Tasks</string>
+    <string name="insights_tab">Insights</string>
+    <string name="daily_intent_hint">What\'s your intention for today?</string>
+    <string name="add_task">Add Task</string>
+    <string name="log_mood">Mood</string>
+    <string name="log_food">Food</string>
+    <string name="log_workout">Workout</string>
+    <string name="no_tasks_today">No tasks for today</string>
+    <string name="food_disclaimer">Estimates only. Not for medical use.</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="complete">Complete</string>
+    <string name="weekly_summary">Weekly Summary</string>
+    <string name="tasks_completed">Tasks Completed</string>
+    <string name="average_mood">Average Mood</string>
+    <string name="workouts_logged">Workouts</string>
+    <string name="avg_daily_calories">Avg. Daily Calories</string>
+</resources>
